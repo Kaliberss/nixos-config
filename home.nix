@@ -30,6 +30,7 @@
      typst
      tinymist
      libreoffice
+     nix-your-shell
      inputs.noctalia.packages.${pkgs.system}.default
      feh
      opencode

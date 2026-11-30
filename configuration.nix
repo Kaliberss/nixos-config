@@ -85,6 +85,8 @@
     ];
 
     programs.firefox.enable = true;
+    programs.zsh.enable = true;
+    users.users.matholl.shell = pkgs.zsh;
 
     programs.nix-ld.enable = true;
     programs.nix-ld.libraries = with pkgs; [
