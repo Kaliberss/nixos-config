@@ -9,6 +9,14 @@
         if command -v nix-your-shell >/dev/null 2>&1; then
             nix-your-shell zsh | source /dev/stdin
         fi
+
+        bindkey '^ ' autosuggest-accept
+       
+        bindkey '^[^M' autosuggest-execute
+
+        bindkey '^[[1;5C' forward-word
+        bindkey '^[[1;5D' backward-word
+
     '';
   };
 
@@ -71,6 +79,7 @@
 
       nix_shell = {
         symbol = " ";
+        impure_msg = "";
         style = "bold #7aa2f7";
         format = "via [$symbol$state]($style) ";
       };
